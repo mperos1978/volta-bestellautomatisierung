@@ -1,0 +1,9 @@
+# Lokale Zugangsdaten und Arbeitsdateien
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+__pycache__/
+.DS_Store
+Thumbs.db
